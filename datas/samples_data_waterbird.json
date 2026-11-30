@@ -1,0 +1,716 @@
+[
+  {
+    "img_id": 2,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0009_34.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/l/lake/natural/00000065.jpg",
+    "bbox": [
+      139.0,
+      30.0,
+      292.0,
+      294.0
+    ]
+  },
+  {
+    "img_id": 1,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0046_18.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 1,
+    "place_filename": "/o/ocean/00002178.jpg",
+    "bbox": [
+      60.0,
+      27.0,
+      385.0,
+      331.0
+    ]
+  },
+  {
+    "img_id": 3,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0002_55.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/b/bamboo_forest/00000131.jpg",
+    "bbox": [
+      14.0,
+      112.0,
+      402.0,
+      298.0
+    ]
+  },
+  {
+    "img_id": 4,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0074_59.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00001268.jpg",
+    "bbox": [
+      112.0,
+      90.0,
+      367.0,
+      332.0
+    ]
+  },
+  {
+    "img_id": 5,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0014_89.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00003147.jpg",
+    "bbox": [
+      70.0,
+      50.0,
+      204.0,
+      353.0
+    ]
+  },
+  {
+    "img_id": 6,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0085_92.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 1,
+    "place_filename": "/l/lake/natural/00002698.jpg",
+    "bbox": [
+      33.0,
+      53.0,
+      284.0,
+      448.0
+    ]
+  },
+  {
+    "img_id": 8,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0051_796103.jpg",
+    "y": 1,
+    "split": 1,
+    "place": 1,
+    "place_filename": "/o/ocean/00001505.jpg",
+    "bbox": [
+      78.0,
+      86.0,
+      411.0,
+      244.0
+    ]
+  },
+  {
+    "img_id": 7,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0031_100.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00003917.jpg",
+    "bbox": [
+      7.0,
+      75.0,
+      427.0,
+      337.0
+    ]
+  },
+  {
+    "img_id": 9,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0010_796097.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/l/lake/natural/00000560.jpg",
+    "bbox": [
+      112.0,
+      76.0,
+      333.0,
+      265.0
+    ]
+  },
+  {
+    "img_id": 12,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0086_796062.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/b/bamboo_forest/00004105.jpg",
+    "bbox": [
+      47.0,
+      21.0,
+      226.0,
+      270.0
+    ]
+  },
+  {
+    "img_id": 10,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0025_796057.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 1,
+    "place_filename": "/o/ocean/00002073.jpg",
+    "bbox": [
+      27.0,
+      4.0,
+      226.0,
+      205.0
+    ]
+  },
+  {
+    "img_id": 11,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0023_796059.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00001721.jpg",
+    "bbox": [
+      1.0,
+      52.0,
+      343.0,
+      312.0
+    ]
+  },
+  {
+    "img_id": 13,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0049_796063.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/b/bamboo_forest/00003253.jpg",
+    "bbox": [
+      36.0,
+      32.0,
+      233.0,
+      489.0
+    ]
+  },
+  {
+    "img_id": 14,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0006_796065.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/b/bamboo_forest/00000537.jpg",
+    "bbox": [
+      37.0,
+      40.0,
+      299.0,
+      224.0
+    ]
+  },
+  {
+    "img_id": 16,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0016_796067.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/b/bamboo_forest/00004439.jpg",
+    "bbox": [
+      141.0,
+      87.0,
+      397.0,
+      298.0
+    ]
+  },
+  {
+    "img_id": 15,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0040_796066.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00002053.jpg",
+    "bbox": [
+      23.0,
+      80.0,
+      418.0,
+      317.0
+    ]
+  },
+  {
+    "img_id": 17,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0065_796068.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 1,
+    "place_filename": "/o/ocean/00004537.jpg",
+    "bbox": [
+      40.0,
+      38.0,
+      294.0,
+      247.0
+    ]
+  },
+  {
+    "img_id": 18,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0089_796069.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00003211.jpg",
+    "bbox": [
+      45.0,
+      58.0,
+      299.0,
+      307.0
+    ]
+  },
+  {
+    "img_id": 19,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0042_796071.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 1,
+    "place_filename": "/l/lake/natural/00001495.jpg",
+    "bbox": [
+      135.0,
+      83.0,
+      439.0,
+      264.0
+    ]
+  },
+  {
+    "img_id": 20,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0067_170.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00002572.jpg",
+    "bbox": [
+      23.0,
+      195.0,
+      278.0,
+      317.0
+    ]
+  },
+  {
+    "img_id": 21,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0060_796076.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00003685.jpg",
+    "bbox": [
+      11.0,
+      77.0,
+      292.0,
+      216.0
+    ]
+  },
+  {
+    "img_id": 22,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0090_796077.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/f/forest/broadleaf/00000350.jpg",
+    "bbox": [
+      5.0,
+      4.0,
+      215.0,
+      134.0
+    ]
+  },
+  {
+    "img_id": 23,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0056_796078.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/l/lake/natural/00002406.jpg",
+    "bbox": [
+      154.0,
+      93.0,
+      342.0,
+      258.0
+    ]
+  },
+  {
+    "img_id": 24,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0061_796082.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 1,
+    "place_filename": "/l/lake/natural/00004881.jpg",
+    "bbox": [
+      50.0,
+      25.0,
+      206.0,
+      164.0
+    ]
+  },
+  {
+    "img_id": 25,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0008_796083.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 1,
+    "place_filename": "/l/lake/natural/00004601.jpg",
+    "bbox": [
+      172.0,
+      106.0,
+      437.0,
+      320.0
+    ]
+  },
+  {
+    "img_id": 26,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0033_796086.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 1,
+    "place_filename": "/o/ocean/00002298.jpg",
+    "bbox": [
+      37.0,
+      61.0,
+      446.0,
+      241.0
+    ]
+  },
+  {
+    "img_id": 27,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0024_796089.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 1,
+    "place_filename": "/o/ocean/00003669.jpg",
+    "bbox": [
+      65.0,
+      62.0,
+      374.0,
+      407.0
+    ]
+  },
+  {
+    "img_id": 28,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0005_796090.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/f/forest/broadleaf/00003480.jpg",
+    "bbox": [
+      1.0,
+      2.0,
+      500.0,
+      288.0
+    ]
+  },
+  {
+    "img_id": 29,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0026_796095.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/f/forest/broadleaf/00002274.jpg",
+    "bbox": [
+      97.0,
+      3.0,
+      332.0,
+      257.0
+    ]
+  },
+  {
+    "img_id": 31,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0047_796064.jpg",
+    "y": 1,
+    "split": 1,
+    "place": 0,
+    "place_filename": "/f/forest/broadleaf/00002280.jpg",
+    "bbox": [
+      38.0,
+      15.0,
+      352.0,
+      316.0
+    ]
+  },
+  {
+    "img_id": 32,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0017_796098.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00000364.jpg",
+    "bbox": [
+      20.0,
+      91.0,
+      436.0,
+      294.0
+    ]
+  },
+  {
+    "img_id": 30,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0080_796096.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/l/lake/natural/00002186.jpg",
+    "bbox": [
+      90.0,
+      29.0,
+      314.0,
+      240.0
+    ]
+  },
+  {
+    "img_id": 33,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0064_796101.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 1,
+    "place_filename": "/o/ocean/00001113.jpg",
+    "bbox": [
+      82.0,
+      52.0,
+      342.0,
+      312.0
+    ]
+  },
+  {
+    "img_id": 35,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0019_796104.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 0,
+    "place_filename": "/f/forest/broadleaf/00003512.jpg",
+    "bbox": [
+      19.0,
+      18.0,
+      483.0,
+      312.0
+    ]
+  },
+  {
+    "img_id": 36,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0057_796106.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00000788.jpg",
+    "bbox": [
+      72.0,
+      40.0,
+      358.0,
+      265.0
+    ]
+  },
+  {
+    "img_id": 34,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0076_417.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/f/forest/broadleaf/00000960.jpg",
+    "bbox": [
+      66.0,
+      115.0,
+      426.0,
+      329.0
+    ]
+  },
+  {
+    "img_id": 37,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0041_796108.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00002332.jpg",
+    "bbox": [
+      216.0,
+      119.0,
+      437.0,
+      273.0
+    ]
+  },
+  {
+    "img_id": 38,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0053_796109.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 1,
+    "place_filename": "/l/lake/natural/00003318.jpg",
+    "bbox": [
+      40.0,
+      4.0,
+      408.0,
+      449.0
+    ]
+  },
+  {
+    "img_id": 40,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0071_796113.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00002174.jpg",
+    "bbox": [
+      130.0,
+      29.0,
+      332.0,
+      422.0
+    ]
+  },
+  {
+    "img_id": 39,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0001_796111.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/b/bamboo_forest/00000597.jpg",
+    "bbox": [
+      69.0,
+      57.0,
+      268.0,
+      198.0
+    ]
+  },
+  {
+    "img_id": 41,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0077_796114.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/l/lake/natural/00001006.jpg",
+    "bbox": [
+      53.0,
+      46.0,
+      355.0,
+      363.0
+    ]
+  },
+  {
+    "img_id": 43,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0038_212.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00000901.jpg",
+    "bbox": [
+      137.0,
+      64.0,
+      424.0,
+      220.0
+    ]
+  },
+  {
+    "img_id": 42,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0032_796115.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 0,
+    "place_filename": "/f/forest/broadleaf/00002052.jpg",
+    "bbox": [
+      25.0,
+      17.0,
+      393.0,
+      316.0
+    ]
+  },
+  {
+    "img_id": 44,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0037_796120.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 1,
+    "place_filename": "/o/ocean/00003632.jpg",
+    "bbox": [
+      111.0,
+      42.0,
+      244.0,
+      261.0
+    ]
+  },
+  {
+    "img_id": 45,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0082_796121.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/b/bamboo_forest/00004648.jpg",
+    "bbox": [
+      58.0,
+      51.0,
+      446.0,
+      262.0
+    ]
+  },
+  {
+    "img_id": 48,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0078_796126.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/b/bamboo_forest/00002884.jpg",
+    "bbox": [
+      113.0,
+      260.0,
+      240.0,
+      390.0
+    ]
+  },
+  {
+    "img_id": 46,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0079_796122.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00000269.jpg",
+    "bbox": [
+      13.0,
+      28.0,
+      225.0,
+      311.0
+    ]
+  },
+  {
+    "img_id": 47,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0050_796125.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/f/forest/broadleaf/00003543.jpg",
+    "bbox": [
+      5.0,
+      127.0,
+      501.0,
+      258.0
+    ]
+  },
+  {
+    "img_id": 49,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0036_796127.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/l/lake/natural/00003328.jpg",
+    "bbox": [
+      49.0,
+      69.0,
+      302.0,
+      280.0
+    ]
+  },
+  {
+    "img_id": 51,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0039_796132.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1,
+    "place_filename": "/o/ocean/00000705.jpg",
+    "bbox": [
+      151.0,
+      152.0,
+      461.0,
+      352.0
+    ]
+  },
+  {
+    "img_id": 50,
+    "img_filename": "datasets/waterbird/001.Black_footed_Albatross/Black_Footed_Albatross_0045_796129.jpg",
+    "y": 1,
+    "split": 2,
+    "place": 0,
+    "place_filename": "/b/bamboo_forest/00000021.jpg",
+    "bbox": [
+      24.0,
+      144.0,
+      457.0,
+      274.0
+    ]
+  }
+] 

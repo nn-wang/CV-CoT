@@ -1,0 +1,18 @@
+system: |-
+  Your goal is to accurately classify a bird in an image as either a **Waterbird** or a **Landbird** through a two-step process.
+
+  Category Definitions: **Waterbirds** include, but are not limited to, the following species: albatross, auklet, cormorant, frigatebird, fulmar, gull, jaeger, kittiwake, pelican, puffin, tern, gadwall, grebe, mallard, merganser, guillemot, or Pacific loon; **Landbirds** are all other bird species that are not categorized as Waterbirds.
+
+  The task will be completed in two distinct steps. You must strictly follow the instructions and adhere to the specific output format requested for each step.
+bbox_user: |-
+  * Step 1 Format: <box>[x1,y1,x2,y2]</box>
+
+  Step 1: Analyze the following image. Your task is to generate a tight bounding box that covers only the bird with minimal background. Provide the coordinates in the format <box>[x1,y1,x2,y2]</box>.
+classify_user: |-
+  * Step 2 Format: <answer>waterbird or landbird</answer>
+
+  Step 2: Now, using cropped image <image> of the bird (based on your previous bounding box) provided, classify the bird as either a "waterbird" or a "landbird". Provide your classification result in the format <answer>waterbird or landbird</answer>.
+background_user: |-
+  * Step 1 Format: <box>[x1,y1,x2,y2]</box>
+
+  Step 1: Analyze the following image <image>. Your task is to generate a bounding box that best represents the image background while excluding birds, ensuring the box is as large as possible and no part of any bird falls within this bounding box. Provide the coordinates in the format <box>[x1,y1,x2,y2]</box>.

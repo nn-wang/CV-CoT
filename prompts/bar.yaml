@@ -1,0 +1,18 @@
+system: |-
+  Your goal is to accurately classify the action of the main person in an image through a two-step process.
+
+  Category Definitions: climbing, diving, fishing, pole vaulting, racing, throwing.
+
+  The task will be completed in two distinct steps. You must strictly follow the instructions and adhere to the specific output format requested for each step.
+bbox_user: |-
+  * Step 1 Format: <box>[x1,y1,x2,y2]</box>
+
+  Step 1: Analyze the following image <image>. Your task is to generate a tight bounding box that covers the single primary subject in the image. Provide the coordinates in the format <box>[x1,y1,x2,y2]</box>.
+classify_user: |-
+  * Step 2 Format: <answer>Classification Result</answer>
+
+  Step 2: You are given two images in this order: first the original full image, then a cropped image of the main person based on your previous bounding box. Use both images together to classify the person's action into exactly one category: climbing, diving, fishing, pole vaulting, racing, or throwing. The original image provides scene and object context. The cropped image highlights the person's pose. Output only <answer>Classification Result</answer>.
+background_user: |-
+  * Step 1 Format: <box>[x1,y1,x2,y2]</box>
+
+  Step 1: Analyze the following image <image>. Your task is to generate a bounding box that best represents the image background while excluding the primary subject. Provide the coordinates in the format <box>[x1,y1,x2,y2]</box>.

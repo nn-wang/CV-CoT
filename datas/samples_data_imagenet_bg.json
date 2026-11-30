@@ -1,0 +1,415 @@
+[
+    {
+        "img_id": "n02088466_44554",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02088466_44554.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02090622_16991",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02090622_16991.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02110063_28070",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02110063_28070.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02097298_28766",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02097298_28766.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02088466_40708",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02088466_40708.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02106382_19671",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02106382_19671.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02106662_04538",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02106662_04538.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02105855_31994",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02105855_31994.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02109525_02609",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02109525_02609.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02099712_49959",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02099712_49959.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02086240_12394",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02086240_12394.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02109525_47275",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02109525_47275.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02106166_05395",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02106166_05395.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02089078_18840",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02089078_18840.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02099601_30710",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02099601_30710.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02111129_26684",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02111129_26684.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02097209_28518",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02097209_28518.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02108089_22458",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02108089_22458.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02105855_06114",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02105855_06114.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02108000_05283",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02108000_05283.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02097047_46002",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02097047_46002.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02088238_08311",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02088238_08311.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02088632_40515",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02088632_40515.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02107908_45980",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02107908_45980.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02097658_34815",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02097658_34815.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02099849_17132",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02099849_17132.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02101006_16085",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02101006_16085.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02108422_04056",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02108422_04056.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02111889_27025",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02111889_27025.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02105641_22429",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02105641_22429.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02088238_24881",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02088238_24881.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02107312_19364",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02107312_19364.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02085620_28943",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02085620_28943.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02094258_24731",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02094258_24731.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02106662_22976",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02106662_22976.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02105412_30065",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02105412_30065.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02112706_19318",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02112706_19318.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02108915_02780",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02108915_02780.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02113712_29375",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02113712_29375.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02088364_09664",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02088364_09664.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02107908_42344",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02107908_42344.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02094433_47648",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02094433_47648.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02112350_23661",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02112350_23661.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02086646_26199",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02086646_26199.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02089867_13818",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02089867_13818.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02105505_23582",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02105505_23582.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02105505_07534",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02105505_07534.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02113023_35161",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02113023_35161.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02090721_27629",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02090721_27629.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "n02113023_11556",
+        "img_filename": "datasets/bg_challenge/original/val/00_dog/n02113023_11556.JPEG",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "same_fg_n01692333_12229_bg_n02115641_19417",
+        "img_filename": "datasets/bg_challenge/mixed_same/val/03_reptile/fg_n01692333_12229_bg_n02115641_19417.JPEG",
+        "y": 3,
+        "split": 2,
+        "place": 3
+    },
+    {
+        "img_id": "same_fg_n01689811_24283_bg_n02133161_41522",
+        "img_filename": "datasets/bg_challenge/mixed_same/val/03_reptile/fg_n01689811_24283_bg_n02133161_41522.JPEG",
+        "y": 3,
+        "split": 2,
+        "place": 3
+    },
+    {
+        "img_id": "same_fg_n01664065_46069_bg_n02129604_31017",
+        "img_filename": "datasets/bg_challenge/mixed_same/val/03_reptile/fg_n01664065_46069_bg_n02129604_31017.JPEG",
+        "y": 3,
+        "split": 2,
+        "place": 3
+    },
+    {
+        "img_id": "same_fg_n01669191_46122_bg_n02127052_43396",
+        "img_filename": "datasets/bg_challenge/mixed_same/val/03_reptile/fg_n01669191_46122_bg_n02127052_43396.JPEG",
+        "y": 3,
+        "split": 2,
+        "place": 3
+    },
+    {
+        "img_id": "same_fg_n01682714_25668_bg_n02119022_31470",
+        "img_filename": "datasets/bg_challenge/mixed_same/val/03_reptile/fg_n01682714_25668_bg_n02119022_31470.JPEG",
+        "y": 3,
+        "split": 2,
+        "place": 3
+    },
+    {
+        "img_id": "same_fg_n01748264_15596_bg_n02114367_42413",
+        "img_filename": "datasets/bg_challenge/mixed_same/val/03_reptile/fg_n01748264_15596_bg_n02114367_42413.JPEG",
+        "y": 3,
+        "split": 2,
+        "place": 3
+    },
+    {
+        "img_id": "fg_n02514041_45795_bg_n02086646_00613",
+        "img_filename": "datasets/bg_challenge/mixed_rand/val/08_fish/fg_n02514041_45795_bg_n02086646_00613.JPEG",
+        "y": 8,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "fg_n01443537_04655_bg_n02105162_30963",
+        "img_filename": "datasets/bg_challenge/mixed_rand/val/08_fish/fg_n01443537_04655_bg_n02105162_30963.JPEG",
+        "y": 8,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": "fg_n02536864_15546_bg_n02106550_15160",
+        "img_filename": "datasets/bg_challenge/mixed_rand/val/08_fish/fg_n02536864_15546_bg_n02106550_15160.JPEG",
+        "y": 8,
+        "split": 2,
+        "place": 0
+    }
+]

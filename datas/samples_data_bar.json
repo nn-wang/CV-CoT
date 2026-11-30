@@ -1,0 +1,352 @@
+[
+    {
+        "img_id": 1,
+        "img_filename": "datasets/BAR/train/pole vaulting_71.jpg",
+        "y": 3,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 2,
+        "img_filename": "datasets/BAR/train/pole vaulting_210.jpg",
+        "y": 3,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 3,
+        "img_filename": "datasets/BAR/train/diving_315.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 4,
+        "img_filename": "datasets/BAR/train/racing_291.jpg",
+        "y": 4,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 5,
+        "img_filename": "datasets/BAR/train/racing_7.jpg",
+        "y": 4,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 6,
+        "img_filename": "datasets/BAR/train/pole vaulting_184.jpg",
+        "y": 3,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 7,
+        "img_filename": "datasets/BAR/train/fishing_71.jpg",
+        "y": 2,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 8,
+        "img_filename": "datasets/BAR/train/racing_31.jpg",
+        "y": 4,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 9,
+        "img_filename": "datasets/BAR/train/climbing_274.jpg",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 10,
+        "img_filename": "datasets/BAR/train/throwing_170.jpg",
+        "y": 5,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 11,
+        "img_filename": "datasets/BAR/train/diving_499.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 12,
+        "img_filename": "datasets/BAR/train/pole vaulting_67.jpg",
+        "y": 3,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 13,
+        "img_filename": "datasets/BAR/train/diving_297.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 14,
+        "img_filename": "datasets/BAR/train/diving_173.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 15,
+        "img_filename": "datasets/BAR/train/racing_20.jpg",
+        "y": 4,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 16,
+        "img_filename": "datasets/BAR/train/diving_360.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 17,
+        "img_filename": "datasets/BAR/train/diving_216.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 18,
+        "img_filename": "datasets/BAR/train/diving_74.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 19,
+        "img_filename": "datasets/BAR/train/diving_288.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 20,
+        "img_filename": "datasets/BAR/train/diving_371.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 21,
+        "img_filename": "datasets/BAR/train/diving_388.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 22,
+        "img_filename": "datasets/BAR/train/racing_129.jpg",
+        "y": 4,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 23,
+        "img_filename": "datasets/BAR/train/racing_130.jpg",
+        "y": 4,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 24,
+        "img_filename": "datasets/BAR/train/diving_115.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 25,
+        "img_filename": "datasets/BAR/train/diving_226.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 26,
+        "img_filename": "datasets/BAR/train/climbing_303.jpg",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 27,
+        "img_filename": "datasets/BAR/train/racing_80.jpg",
+        "y": 4,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 28,
+        "img_filename": "datasets/BAR/train/climbing_195.jpg",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 29,
+        "img_filename": "datasets/BAR/train/racing_66.jpg",
+        "y": 4,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 30,
+        "img_filename": "datasets/BAR/train/pole vaulting_271.jpg",
+        "y": 3,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 31,
+        "img_filename": "datasets/BAR/train/diving_427.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 32,
+        "img_filename": "datasets/BAR/train/fishing_157.jpg",
+        "y": 2,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 33,
+        "img_filename": "datasets/BAR/train/diving_159.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 34,
+        "img_filename": "datasets/BAR/train/diving_193.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 35,
+        "img_filename": "datasets/BAR/train/throwing_150.jpg",
+        "y": 5,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 36,
+        "img_filename": "datasets/BAR/train/climbing_89.jpg",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 37,
+        "img_filename": "datasets/BAR/train/pole vaulting_177.jpg",
+        "y": 3,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 38,
+        "img_filename": "datasets/BAR/train/diving_182.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 39,
+        "img_filename": "datasets/BAR/train/climbing_119.jpg",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 40,
+        "img_filename": "datasets/BAR/train/fishing_161.jpg",
+        "y": 2,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 41,
+        "img_filename": "datasets/BAR/train/fishing_131.jpg",
+        "y": 2,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 42,
+        "img_filename": "datasets/BAR/train/throwing_220.jpg",
+        "y": 5,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 43,
+        "img_filename": "datasets/BAR/train/diving_127.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 44,
+        "img_filename": "datasets/BAR/train/racing_138.jpg",
+        "y": 4,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 45,
+        "img_filename": "datasets/BAR/train/diving_441.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 46,
+        "img_filename": "datasets/BAR/train/climbing_90.jpg",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 47,
+        "img_filename": "datasets/BAR/train/climbing_95.jpg",
+        "y": 0,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 48,
+        "img_filename": "datasets/BAR/train/diving_515.jpg",
+        "y": 1,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 49,
+        "img_filename": "datasets/BAR/train/fishing_162.jpg",
+        "y": 2,
+        "split": 2,
+        "place": 0
+    },
+    {
+        "img_id": 50,
+        "img_filename": "datasets/BAR/train/fishing_9.jpg",
+        "y": 2,
+        "split": 2,
+        "place": 0
+    }
+]

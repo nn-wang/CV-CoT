@@ -1,5 +1,12 @@
 .DS_Store
 __pycache__/
 *.py[cod]
+.venv/
+venv/
 .env
 .env.*
+!.env.example
+/datasets/
+/models/
+/outputs/
+/datas/preprocess/

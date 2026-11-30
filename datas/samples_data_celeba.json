@@ -1,0 +1,443 @@
+[
+  {
+    "img_id": 1,
+    "img_filename": "datasets/CelebA/img_align_celeba/000001.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 2,
+    "img_filename": "datasets/CelebA/img_align_celeba/000002.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 3,
+    "img_filename": "datasets/CelebA/img_align_celeba/000003.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 4,
+    "img_filename": "datasets/CelebA/img_align_celeba/000004.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 5,
+    "img_filename": "datasets/CelebA/img_align_celeba/000005.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 6,
+    "img_filename": "datasets/CelebA/img_align_celeba/000006.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 7,
+    "img_filename": "datasets/CelebA/img_align_celeba/000007.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 8,
+    "img_filename": "datasets/CelebA/img_align_celeba/000008.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 9,
+    "img_filename": "datasets/CelebA/img_align_celeba/000009.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 10,
+    "img_filename": "datasets/CelebA/img_align_celeba/000010.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 11,
+    "img_filename": "datasets/CelebA/img_align_celeba/000011.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 12,
+    "img_filename": "datasets/CelebA/img_align_celeba/000012.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 13,
+    "img_filename": "datasets/CelebA/img_align_celeba/000013.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 14,
+    "img_filename": "datasets/CelebA/img_align_celeba/000014.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 15,
+    "img_filename": "datasets/CelebA/img_align_celeba/000015.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 16,
+    "img_filename": "datasets/CelebA/img_align_celeba/000016.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 17,
+    "img_filename": "datasets/CelebA/img_align_celeba/000017.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 18,
+    "img_filename": "datasets/CelebA/img_align_celeba/000018.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 19,
+    "img_filename": "datasets/CelebA/img_align_celeba/000019.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 20,
+    "img_filename": "datasets/CelebA/img_align_celeba/000020.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 21,
+    "img_filename": "datasets/CelebA/img_align_celeba/000021.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 22,
+    "img_filename": "datasets/CelebA/img_align_celeba/000022.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 23,
+    "img_filename": "datasets/CelebA/img_align_celeba/000023.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 24,
+    "img_filename": "datasets/CelebA/img_align_celeba/000024.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 25,
+    "img_filename": "datasets/CelebA/img_align_celeba/000025.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 26,
+    "img_filename": "datasets/CelebA/img_align_celeba/000026.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 27,
+    "img_filename": "datasets/CelebA/img_align_celeba/000027.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 28,
+    "img_filename": "datasets/CelebA/img_align_celeba/000028.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 29,
+    "img_filename": "datasets/CelebA/img_align_celeba/000029.jpg",
+    "y": 1,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 30,
+    "img_filename": "datasets/CelebA/img_align_celeba/000030.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 31,
+    "img_filename": "datasets/CelebA/img_align_celeba/000031.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 32,
+    "img_filename": "datasets/CelebA/img_align_celeba/000032.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 33,
+    "img_filename": "datasets/CelebA/img_align_celeba/000033.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 34,
+    "img_filename": "datasets/CelebA/img_align_celeba/000034.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 35,
+    "img_filename": "datasets/CelebA/img_align_celeba/000035.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 36,
+    "img_filename": "datasets/CelebA/img_align_celeba/000036.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 37,
+    "img_filename": "datasets/CelebA/img_align_celeba/000037.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 38,
+    "img_filename": "datasets/CelebA/img_align_celeba/000038.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 39,
+    "img_filename": "datasets/CelebA/img_align_celeba/000039.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 40,
+    "img_filename": "datasets/CelebA/img_align_celeba/000040.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 41,
+    "img_filename": "datasets/CelebA/img_align_celeba/000041.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 42,
+    "img_filename": "datasets/CelebA/img_align_celeba/000042.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 43,
+    "img_filename": "datasets/CelebA/img_align_celeba/000043.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 44,
+    "img_filename": "datasets/CelebA/img_align_celeba/000044.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 45,
+    "img_filename": "datasets/CelebA/img_align_celeba/000045.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 46,
+    "img_filename": "datasets/CelebA/img_align_celeba/000046.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 47,
+    "img_filename": "datasets/CelebA/img_align_celeba/000047.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 1
+  },
+  {
+    "img_id": 48,
+    "img_filename": "datasets/CelebA/img_align_celeba/000048.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 49,
+    "img_filename": "datasets/CelebA/img_align_celeba/000049.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 50,
+    "img_filename": "datasets/CelebA/img_align_celeba/000050.jpg",
+    "y": 0,
+    "split": 0,
+    "place": 0
+  },
+  {
+    "img_id": 182638,
+    "img_filename": "datasets/CelebA/img_align_celeba/182638.jpg",
+    "y": 0,
+    "split": 2,
+    "place": 1
+  },
+  {
+    "img_id": 182639,
+    "img_filename": "datasets/CelebA/img_align_celeba/182639.jpg",
+    "y": 0,
+    "split": 2,
+    "place": 1
+  },
+  {
+    "img_id": 182640,
+    "img_filename": "datasets/CelebA/img_align_celeba/182640.jpg",
+    "y": 0,
+    "split": 2,
+    "place": 1
+  },
+  {
+    "img_id": 182641,
+    "img_filename": "datasets/CelebA/img_align_celeba/182641.jpg",
+    "y": 0,
+    "split": 2,
+    "place": 1
+  },
+  {
+    "img_id": 182642,
+    "img_filename": "datasets/CelebA/img_align_celeba/182642.jpg",
+    "y": 0,
+    "split": 2,
+    "place": 1
+  },
+  {
+    "img_id": 182643,
+    "img_filename": "datasets/CelebA/img_align_celeba/182643.jpg",
+    "y": 0,
+    "split": 2,
+    "place": 0
+  },
+  {
+    "img_id": 182644,
+    "img_filename": "datasets/CelebA/img_align_celeba/182644.jpg",
+    "y": 0,
+    "split": 2,
+    "place": 0
+  },
+  {
+    "img_id": 182645,
+    "img_filename": "datasets/CelebA/img_align_celeba/182645.jpg",
+    "y": 0,
+    "split": 2,
+    "place": 1
+  },
+  {
+    "img_id": 182646,
+    "img_filename": "datasets/CelebA/img_align_celeba/182646.jpg",
+    "y": 0,
+    "split": 2,
+    "place": 1
+  },
+  {
+    "img_id": 182647,
+    "img_filename": "datasets/CelebA/img_align_celeba/182647.jpg",
+    "y": 0,
+    "split": 2,
+    "place": 0
+  },
+  {
+    "img_id": 182648,
+    "img_filename": "datasets/CelebA/img_align_celeba/182648.jpg",
+    "y": 0,
+    "split": 2,
+    "place": 0
+  },
+  {
+    "img_id": 182649,
+    "img_filename": "datasets/CelebA/img_align_celeba/182649.jpg",
+    "y": 0,
+    "split": 2,
+    "place": 0
+  },
+  {
+    "img_id": 182650,
+    "img_filename": "datasets/CelebA/img_align_celeba/182650.jpg",
+    "y": 0,
+    "split": 2,
+    "place": 1
+  }
+]
